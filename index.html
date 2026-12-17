@@ -1,34 +1,146 @@
-<html lang="en">
+<!DOCTYPE html>
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="MusicFlow - Busca y escucha tu música favorita">
+    <title>MusicFlow | Busca y escucha música</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-        <header>
-            <h1> Mi primera página web</h1>
-            <h2> Martín Lozada</h2>
-            <h3> Esta es la clase para el proyecto final</h3>
-            <p> Bienvenidos</p>
-        </header>
-        <nav>
-            <a href="#"> Inicio </a>
-            <a href="contactanos"> Contáctanos</a>
-            <a href="#servicios"> Servicios</a>
-            <a href="proyecto.py"> Proyecto</a>
-        <main id="Contáctanos">
-            <section>
-                <h1>Academia de programación</h1>
-                <img src="img/imagen music 1.avif" alt="">
-                <p>Escuela de programación para estudiantes chéveres</p>
-            </section>
-            <section>
-                <h1>Academia</h1>
-                <img src="img/imagen music 1.avif" alt="">
-                <p>Escuela</p>
-            </section>
-        </nav>
+
+    <!-- ============================================
+         ENCABEZADO
+         ============================================ -->
+    <header>
+        <h1>🎵 MusicFlow</h1>
+        <p class="subtitulo">Busca y escucha tu música favorita</p>
+
+        <form class="buscador" role="search" action="#" method="get">
+            <label for="buscar" class="sr-only">Buscar canción, artista o álbum</label>
+            <input 
+                type="search" 
+                id="buscar" 
+                name="q" 
+                placeholder="Busca una canción, artista o álbum..."
+                autocomplete="off">
+            <button type="submit">Buscar</button>
+        </form>
+    </header>
+
+    <!-- ============================================
+         NAVEGACIÓN
+         ============================================ -->
+    <nav aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#canciones">Canciones</a>
+        <a href="#artistas">Artistas</a>
+        <a href="#playlists">Playlists</a>
+        <a href="proyecto.py" class="boton-python">🐍 Proyecto Python</a>
+    </nav>
+
+    <!-- ============================================
+         CONTENIDO PRINCIPAL
+         ============================================ -->
+    <main id="inicio">
+
+        <!-- Sección: Canciones populares -->
+        <section id="canciones">
+            <h2>Canciones populares</h2>
+            <p class="descripcion">Las canciones más escuchadas esta semana.</p>
+
+            <div class="grid-canciones">
+
+                <article class="tarjeta-cancion">
+                    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400&q=80" alt="Ondas de sonido neón" loading="lazy">
+                    <h3>Music Wave</h3>
+                    <p class="artista">Luna Vega</p>
+                    <audio controls>
+                        <source src="audio/music-wave.mp3" type="audio/mpeg">
+                        Tu navegador no soporta el elemento de audio.
+                    </audio>
+                </article>
+
+                <article class="tarjeta-cancion">
+                    <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400&q=80" alt="Visualizador de sonido" loading="lazy">
+                    <h3>Sound Visualisation</h3>
+                    <p class="artista">The Starlights</p>
+                    <audio controls>
+                        <source src="audio/sound-visualisation.mp3" type="audio/mpeg">
+                        Tu navegador no soporta el elemento de audio.
+                    </audio>
+                </article>
+
+                <article class="tarjeta-cancion">
+                    <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=400&q=80" alt="Atardecer synthwave" loading="lazy">
+                    <h3>Retrowave Sunset</h3>
+                    <p class="artista">Ritmo Caliente</p>
+                    <audio controls>
+                        <source src="audio/retrowave-sunset.mp3" type="audio/mpeg">
+                        Tu navegador no soporta el elemento de audio.
+                    </audio>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Sección: Artistas -->
+        <section id="artistas">
+            <h2>Artistas destacados</h2>
+            <p class="descripcion">Los artistas más populares del momento.</p>
+
+            <div class="grid-artistas">
+                <article class="tarjeta-artista">
+                    <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=400&q=80" alt="Vinilo de Jazz" loading="lazy">
+                    <h3>Luna Vega</h3>
+                    <p>Jazz</p>
+                </article>
+
+                <article class="tarjeta-artista">
+                    <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=400&q=80" alt="Vinilo de Pop" loading="lazy">
+                    <h3>The Starlights</h3>
+                    <p>Pop</p>
+                </article>
+
+                <article class="tarjeta-artista">
+                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&q=80" alt="Vinilo de Rock" loading="lazy">
+                    <h3>Ritmo Caliente</h3>
+                    <p>Rock</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección: Playlists -->
+        <section id="playlists">
+            <h2>Playlists</h2>
+            <p class="descripcion">Colecciones creadas para cada momento.</p>
+
+            <div class="grid-playlists">
+                <article class="tarjeta-playlist">
+                    <img src="https://images.unsplash.com/photo-1511192336575-5a79af67a629?w=400&q=80" alt="Playlist de Jazz" loading="lazy">
+                    <h3>🌙 Jazz para estudiar</h3>
+                    <p>Música relajante para concentrarte.</p>
+                </article>
+
+                <article class="tarjeta-playlist">
+                    <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=400&q=80" alt="Playlist Synthwave" loading="lazy">
+                    <h3>🔥 Synthwave para entrenar</h3>
+                    <p>Ritmos energéticos para tu workout.</p>
+                </article>
+
+                <article class="tarjeta-playlist">
+                    <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=400&q=80" alt="Playlist Pop" loading="lazy">
+                    <h3>🎉 Pop para fiestas</h3>
+                    <p>Los hits que no pueden faltar.</p>
+                </article>
+            </div>
+        </section>
+
     </main>
+
+    <footer>
+        <p>© 2025 MusicFlow — Proyecto final de Martín Lozada</p>
+    </footer>
+
 </body>
 </html>
